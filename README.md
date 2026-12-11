@@ -7,6 +7,18 @@ teachcourses downloads subjects, training providers, and courses as pandas
 DataFrames. It handles pagination, supports course filters, and retries
 temporary request failures.
 
+## Installation from TestPyPI
+
+Requires Python 3.13 or later. Run these commands in your Python environment:
+
+```bash
+python -m pip install "pandas>=3.1.2" "requests>=2.34.2"
+python -m pip install --index-url https://test.pypi.org/simple/ --no-deps teachcourses==0.1.0
+```
+
+See the [teachcourses documentation](https://teachcourses.readthedocs.io/en/latest/)
+for the worked example notebook and API reference.
+
 ## Installation from source
 
 Requires Python 3.13 or later.
